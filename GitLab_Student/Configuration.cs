@@ -1,1 +1,1 @@
-﻿// Student configuration block
+﻿// Student configuration block .IsRequired()
