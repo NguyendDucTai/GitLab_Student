@@ -6,4 +6,3 @@
     public string Email { get; set; }
 }
 // BUG FIXED
-// Add Search feature
