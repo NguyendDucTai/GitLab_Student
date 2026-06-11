@@ -1,1 +1,3 @@
-﻿// Student configuration block .HasMaxLength(255)
+
+// Student configuration block .HasMaxLength(255) .IsRequired()
+
