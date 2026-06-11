@@ -7,3 +7,4 @@
 }
 // BUG FIXED
 // Add Search feature
+// Accidentally break the database connection
